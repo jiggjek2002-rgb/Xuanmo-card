@@ -1,0 +1,11 @@
+# Windows and macOS filesystem metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Microsoft Office temporary and lock files
+~$*
+
+# Temporary exports
+*.tmp
+*.temp
